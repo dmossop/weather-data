@@ -17,27 +17,27 @@
     "feels_like": -1.06,
     "temp_min": -1.06,
     "temp_max": -1.06,
-    "pressure": 1027,
-    "humidity": 32,
-    "sea_level": 1027,
-    "grnd_level": 1022
+    "pressure": 1016,
+    "humidity": 46,
+    "sea_level": 1016,
+    "grnd_level": 1012
   },
   "visibility": 10000,
   "wind": {
-    "speed": 1.26,
-    "deg": 216,
-    "gust": 1.23
+    "speed": 1.09,
+    "deg": 351,
+    "gust": 0.99
   },
   "clouds": {
     "all": 0
   },
-  "dt": 1795869937,
+  "dt": 1795957652,
   "sys": {
     "type": 1,
     "id": 9609,
     "country": "CN",
-    "sunrise": 1795821201,
-    "sunset": 1795855887
+    "sunrise": 1795907664,
+    "sunset": 1795942265
   },
   "timezone": 28800,
   "id": 1816670,
