@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": -4.2576,
+    "lat": 55.8652
+  },
+  "weather": [
+    {
+      "id": 803,
+      "main": "Clouds",
+      "description": "broken clouds",
+      "icon": "04d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 12.61,
+    "feels_like": 12.28,
+    "temp_min": 12.41,
+    "temp_max": 12.89,
+    "pressure": 1001,
+    "humidity": 90,
+    "sea_level": 1001,
+    "grnd_level": 991
+  },
+  "visibility": 4100,
+  "wind": {
+    "speed": 13.38,
+    "deg": 200,
+    "gust": 19.03
+  },
+  "clouds": {
+    "all": 75
+  },
+  "dt": 1796050860,
+  "sys": {
+    "type": 2,
+    "id": 2017088,
+    "country": "GB",
+    "sunrise": 1796026876,
+    "sunset": 1796053824
+  },
+  "timezone": 0,
+  "id": 2648579,
+  "name": "Glasgow",
+  "cod": 200
+}
