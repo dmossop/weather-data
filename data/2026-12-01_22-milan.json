@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 9.1895,
+    "lat": 45.4643
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 2.71,
+    "feels_like": 2.71,
+    "temp_min": 0.99,
+    "temp_max": 3.28,
+    "pressure": 1031,
+    "humidity": 87,
+    "sea_level": 1031,
+    "grnd_level": 1016
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 0.89,
+    "deg": 277,
+    "gust": 1.34
+  },
+  "clouds": {
+    "all": 2
+  },
+  "dt": 1796163642,
+  "sys": {
+    "type": 2,
+    "id": 2107179,
+    "country": "IT",
+    "sunrise": 1796107362,
+    "sunset": 1796139725
+  },
+  "timezone": 3600,
+  "id": 3173435,
+  "name": "Milan",
+  "cod": 200
+}

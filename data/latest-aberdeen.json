@@ -8,38 +8,38 @@
       "id": 500,
       "main": "Rain",
       "description": "light rain",
-      "icon": "10d"
+      "icon": "10n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 12.27,
-    "feels_like": 11.82,
-    "temp_min": 12.27,
-    "temp_max": 12.52,
-    "pressure": 999,
+    "temp": 7.27,
+    "feels_like": 5.96,
+    "temp_min": 6.41,
+    "temp_max": 7.27,
+    "pressure": 1006,
     "humidity": 87,
-    "sea_level": 999,
-    "grnd_level": 992
+    "sea_level": 1006,
+    "grnd_level": 998
   },
   "visibility": 10000,
   "wind": {
-    "speed": 6.69,
-    "deg": 190
+    "speed": 2.06,
+    "deg": 270
   },
   "rain": {
-    "1h": 0.27
+    "1h": 0.26
   },
   "clouds": {
-    "all": 75
+    "all": 100
   },
-  "dt": 1796051122,
+  "dt": 1796163854,
   "sys": {
     "type": 1,
     "id": 1440,
     "country": "GB",
-    "sunrise": 1796026828,
-    "sunset": 1796052835
+    "sunrise": 1796113334,
+    "sunset": 1796139173
   },
   "timezone": 0,
   "id": 2657832,

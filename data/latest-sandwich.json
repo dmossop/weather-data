@@ -8,36 +8,36 @@
       "id": 804,
       "main": "Clouds",
       "description": "overcast clouds",
-      "icon": "04d"
+      "icon": "04n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 11.96,
-    "feels_like": 11.35,
-    "temp_min": 11.64,
+    "temp": 11.44,
+    "feels_like": 11.07,
+    "temp_min": 11.08,
     "temp_max": 12.31,
-    "pressure": 1022,
-    "humidity": 82,
-    "sea_level": 1022,
-    "grnd_level": 1019
+    "pressure": 1020,
+    "humidity": 93,
+    "sea_level": 1020,
+    "grnd_level": 1017
   },
   "visibility": 10000,
   "wind": {
-    "speed": 6.78,
-    "deg": 213,
-    "gust": 12.86
+    "speed": 7.55,
+    "deg": 209,
+    "gust": 14.05
   },
   "clouds": {
-    "all": 93
+    "all": 100
   },
-  "dt": 1796051122,
+  "dt": 1796163854,
   "sys": {
     "type": 2,
     "id": 2072746,
     "country": "GB",
-    "sunrise": 1796024127,
-    "sunset": 1796053886
+    "sunrise": 1796110611,
+    "sunset": 1796140246
   },
   "timezone": 0,
   "id": 2638542,

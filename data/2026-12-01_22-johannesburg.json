@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 28.0436,
+    "lat": -26.2023
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 22.25,
+    "feels_like": 22.15,
+    "temp_min": 20.97,
+    "temp_max": 22.61,
+    "pressure": 1013,
+    "humidity": 62,
+    "sea_level": 1013,
+    "grnd_level": 829
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 1.21,
+    "deg": 309,
+    "gust": 2.8
+  },
+  "clouds": {
+    "all": 3
+  },
+  "dt": 1796163750,
+  "sys": {
+    "type": 2,
+    "id": 2005686,
+    "country": "ZA",
+    "sunrise": 1796180853,
+    "sunset": 1796230027
+  },
+  "timezone": 7200,
+  "id": 993800,
+  "name": "Johannesburg",
+  "cod": 200
+}
