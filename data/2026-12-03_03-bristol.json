@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": -2.5967,
+    "lat": 51.4552
+  },
+  "weather": [
+    {
+      "id": 801,
+      "main": "Clouds",
+      "description": "few clouds",
+      "icon": "02n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 4.81,
+    "feels_like": 0.8,
+    "temp_min": 4.68,
+    "temp_max": 6.36,
+    "pressure": 1032,
+    "humidity": 91,
+    "sea_level": 1032,
+    "grnd_level": 1026
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 5.66,
+    "deg": 40
+  },
+  "clouds": {
+    "all": 11
+  },
+  "dt": 1796268805,
+  "sys": {
+    "type": 2,
+    "id": 2029649,
+    "country": "GB",
+    "sunrise": 1796284570,
+    "sunset": 1796313868
+  },
+  "timezone": 0,
+  "id": 2654675,
+  "name": "Bristol",
+  "cod": 200
+}

@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": -2.0981,
+    "lat": 57.1437
+  },
+  "weather": [
+    {
+      "id": 801,
+      "main": "Clouds",
+      "description": "few clouds",
+      "icon": "02n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": -0.73,
+    "feels_like": -2.65,
+    "temp_min": -0.73,
+    "temp_max": 2.52,
+    "pressure": 1033,
+    "humidity": 93,
+    "sea_level": 1033,
+    "grnd_level": 1025
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 1.54,
+    "deg": 350
+  },
+  "clouds": {
+    "all": 23
+  },
+  "dt": 1796268925,
+  "sys": {
+    "type": 1,
+    "id": 1440,
+    "country": "GB",
+    "sunrise": 1796286339,
+    "sunset": 1796311859
+  },
+  "timezone": 0,
+  "id": 2657832,
+  "name": "Aberdeen",
+  "cod": 200
+}

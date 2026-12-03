@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": 2.3488,
+    "lat": 48.8534
+  },
+  "weather": [
+    {
+      "id": 701,
+      "main": "Mist",
+      "description": "mist",
+      "icon": "50n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 6.19,
+    "feels_like": 4.25,
+    "temp_min": 5.68,
+    "temp_max": 6.46,
+    "pressure": 1032,
+    "humidity": 93,
+    "sea_level": 1032,
+    "grnd_level": 1023
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 2.57,
+    "deg": 130
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1796268671,
+  "sys": {
+    "type": 2,
+    "id": 2012208,
+    "country": "FR",
+    "sunrise": 1796282705,
+    "sunset": 1796313357
+  },
+  "timezone": 3600,
+  "id": 2988507,
+  "name": "Paris",
+  "cod": 200
+}
