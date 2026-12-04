@@ -5,39 +5,42 @@
   },
   "weather": [
     {
-      "id": 804,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04n"
+      "id": 600,
+      "main": "Snow",
+      "description": "light snow",
+      "icon": "13n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": -4.76,
-    "feels_like": -8.27,
-    "temp_min": -4.76,
-    "temp_max": -4.71,
-    "pressure": 1030,
-    "humidity": 89,
-    "sea_level": 1030,
-    "grnd_level": 1010
+    "temp": -5.11,
+    "feels_like": -9.1,
+    "temp_min": -5.19,
+    "temp_max": -4.23,
+    "pressure": 1018,
+    "humidity": 60,
+    "sea_level": 1018,
+    "grnd_level": 998
   },
-  "visibility": 3375,
+  "visibility": 9558,
   "wind": {
-    "speed": 2.19,
-    "deg": 128,
-    "gust": 4.72
+    "speed": 2.52,
+    "deg": 167,
+    "gust": 5.26
+  },
+  "snow": {
+    "1h": 0.11
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1796268892,
+  "dt": 1796360468,
   "sys": {
-    "type": 1,
-    "id": 9027,
+    "type": 2,
+    "id": 2095214,
     "country": "RU",
-    "sunrise": 1796276268,
-    "sunset": 1796302862
+    "sunrise": 1796362761,
+    "sunset": 1796389217
   },
   "timezone": 10800,
   "id": 524901,
