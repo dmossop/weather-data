@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 37.6156,
+    "lat": 55.7522
+  },
+  "weather": [
+    {
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": -3.99,
+    "feels_like": -9.41,
+    "temp_min": -4.71,
+    "temp_max": -2.76,
+    "pressure": 1028,
+    "humidity": 62,
+    "sea_level": 1028,
+    "grnd_level": 1010
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 4.29,
+    "deg": 239,
+    "gust": 9.29
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1796562239,
+  "sys": {
+    "type": 2,
+    "id": 2095214,
+    "country": "RU",
+    "sunrise": 1796535738,
+    "sunset": 1796561937
+  },
+  "timezone": 10800,
+  "id": 524901,
+  "name": "Moscow",
+  "cod": 200
+}

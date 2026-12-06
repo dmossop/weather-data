@@ -1,0 +1,49 @@
+{
+  "coord": {
+    "lon": 116.3972,
+    "lat": 39.9075
+  },
+  "weather": [
+    {
+      "id": 601,
+      "main": "Snow",
+      "description": "snow",
+      "icon": "13n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": -1.06,
+    "feels_like": -1.06,
+    "temp_min": -1.06,
+    "temp_max": -1.06,
+    "pressure": 1025,
+    "humidity": 95,
+    "sea_level": 1025,
+    "grnd_level": 1020
+  },
+  "visibility": 148,
+  "wind": {
+    "speed": 0.39,
+    "deg": 162,
+    "gust": 1.45
+  },
+  "snow": {
+    "1h": 0.56
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1796562263,
+  "sys": {
+    "type": 1,
+    "id": 9609,
+    "country": "CN",
+    "sunrise": 1796512876,
+    "sunset": 1796546973
+  },
+  "timezone": 28800,
+  "id": 1816670,
+  "name": "Beijing",
+  "cod": 200
+}
