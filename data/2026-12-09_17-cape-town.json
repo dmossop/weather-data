@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 18.4232,
+    "lat": -33.9258
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 26.72,
+    "feels_like": 27.61,
+    "temp_min": 25.62,
+    "temp_max": 27.93,
+    "pressure": 1007,
+    "humidity": 58,
+    "sea_level": 1007,
+    "grnd_level": 1005
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 6.71,
+    "deg": 210,
+    "gust": 11.62
+  },
+  "clouds": {
+    "all": 4
+  },
+  "dt": 1796838219,
+  "sys": {
+    "type": 2,
+    "id": 2073005,
+    "country": "ZA",
+    "sunrise": 1796786906,
+    "sunset": 1796838536
+  },
+  "timezone": 7200,
+  "id": 3369157,
+  "name": "Cape Town",
+  "cod": 200
+}

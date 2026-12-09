@@ -1,0 +1,49 @@
+{
+  "coord": {
+    "lon": 27.7752,
+    "lat": -26.0858
+  },
+  "weather": [
+    {
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 22.68,
+    "feels_like": 21.87,
+    "temp_min": 21.2,
+    "temp_max": 22.68,
+    "pressure": 1013,
+    "humidity": 33,
+    "sea_level": 1013,
+    "grnd_level": 835
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 4.69,
+    "deg": 144,
+    "gust": 8.11
+  },
+  "rain": {
+    "1h": 0.19
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1796838326,
+  "sys": {
+    "type": 1,
+    "id": 1935,
+    "country": "ZA",
+    "sunrise": 1796785779,
+    "sunset": 1796835173
+  },
+  "timezone": 7200,
+  "id": 986822,
+  "name": "Krugersdorp",
+  "cod": 200
+}
