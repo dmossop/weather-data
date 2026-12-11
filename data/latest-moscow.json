@@ -13,31 +13,31 @@
   ],
   "base": "stations",
   "main": {
-    "temp": -4.76,
-    "feels_like": -7.81,
-    "temp_min": -5.71,
-    "temp_max": -4.76,
-    "pressure": 1007,
-    "humidity": 82,
-    "sea_level": 1007,
-    "grnd_level": 990
+    "temp": -9,
+    "feels_like": -15.11,
+    "temp_min": -9.71,
+    "temp_max": -8.12,
+    "pressure": 1014,
+    "humidity": 65,
+    "sea_level": 1014,
+    "grnd_level": 994
   },
-  "visibility": 10000,
+  "visibility": 7304,
   "wind": {
-    "speed": 1.87,
-    "deg": 144,
-    "gust": 3.72
+    "speed": 3.75,
+    "deg": 154,
+    "gust": 8.1
   },
   "clouds": {
-    "all": 95
+    "all": 100
   },
-  "dt": 1796930576,
+  "dt": 1797021249,
   "sys": {
-    "type": 1,
-    "id": 9027,
+    "type": 2,
+    "id": 2095214,
     "country": "RU",
-    "sunrise": 1796881657,
-    "sunset": 1796907423
+    "sunrise": 1796968129,
+    "sunset": 1796993805
   },
   "timezone": 10800,
   "id": 524901,
