@@ -13,31 +13,31 @@
   ],
   "base": "stations",
   "main": {
-    "temp": -4.06,
-    "feels_like": -6.22,
-    "temp_min": -4.06,
-    "temp_max": -4.06,
-    "pressure": 1037,
-    "humidity": 78,
-    "sea_level": 1037,
-    "grnd_level": 1031
+    "temp": -3.06,
+    "feels_like": -5.51,
+    "temp_min": -3.06,
+    "temp_max": -3.06,
+    "pressure": 1034,
+    "humidity": 80,
+    "sea_level": 1034,
+    "grnd_level": 1029
   },
   "visibility": 10000,
   "wind": {
-    "speed": 1.41,
-    "deg": 38,
-    "gust": 1.88
+    "speed": 1.66,
+    "deg": 13,
+    "gust": 3.04
   },
   "clouds": {
-    "all": 100
+    "all": 97
   },
-  "dt": 1797021481,
+  "dt": 1797103433,
   "sys": {
     "type": 1,
     "id": 9609,
     "country": "CN",
-    "sunrise": 1797031581,
-    "sunset": 1797065379
+    "sunrise": 1797118027,
+    "sunset": 1797151788
   },
   "timezone": 28800,
   "id": 1816670,
