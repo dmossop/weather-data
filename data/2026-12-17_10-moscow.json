@@ -1,0 +1,49 @@
+{
+  "coord": {
+    "lon": 37.6156,
+    "lat": 55.7522
+  },
+  "weather": [
+    {
+      "id": 600,
+      "main": "Snow",
+      "description": "light snow",
+      "icon": "13d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": -1.82,
+    "feels_like": -7.01,
+    "temp_min": -1.85,
+    "temp_max": -1.46,
+    "pressure": 1017,
+    "humidity": 59,
+    "sea_level": 1017,
+    "grnd_level": 997
+  },
+  "visibility": 954,
+  "wind": {
+    "speed": 4.71,
+    "deg": 211,
+    "gust": 10.17
+  },
+  "snow": {
+    "1h": 0.17
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1797504171,
+  "sys": {
+    "type": 2,
+    "id": 2095214,
+    "country": "RU",
+    "sunrise": 1797486885,
+    "sunset": 1797512181
+  },
+  "timezone": 10800,
+  "id": 524901,
+  "name": "Moscow",
+  "cod": 200
+}
