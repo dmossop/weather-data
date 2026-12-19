@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 1.3378,
+    "lat": 51.2722
+  },
+  "weather": [
+    {
+      "id": 802,
+      "main": "Clouds",
+      "description": "scattered clouds",
+      "icon": "03d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 9.47,
+    "feels_like": 6.51,
+    "temp_min": 9.41,
+    "temp_max": 10.31,
+    "pressure": 980,
+    "humidity": 91,
+    "sea_level": 980,
+    "grnd_level": 976
+  },
+  "visibility": 8487,
+  "wind": {
+    "speed": 6.17,
+    "deg": 212,
+    "gust": 11.34
+  },
+  "clouds": {
+    "all": 36
+  },
+  "dt": 1797674152,
+  "sys": {
+    "type": 2,
+    "id": 2072746,
+    "country": "GB",
+    "sunrise": 1797666933,
+    "sunset": 1797695266
+  },
+  "timezone": 0,
+  "id": 2638542,
+  "name": "Sandwich",
+  "cod": 200
+}

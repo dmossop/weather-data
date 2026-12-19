@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 31.0292,
+    "lat": -29.8579
+  },
+  "weather": [
+    {
+      "id": 801,
+      "main": "Clouds",
+      "description": "few clouds",
+      "icon": "02d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 26.16,
+    "feels_like": 26.16,
+    "temp_min": 26.16,
+    "temp_max": 28.51,
+    "pressure": 1009,
+    "humidity": 45,
+    "sea_level": 1009,
+    "grnd_level": 1007
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 5.27,
+    "deg": 97,
+    "gust": 4.31
+  },
+  "clouds": {
+    "all": 11
+  },
+  "dt": 1797674152,
+  "sys": {
+    "type": 2,
+    "id": 2111234,
+    "country": "ZA",
+    "sunrise": 1797648659,
+    "sunset": 1797699284
+  },
+  "timezone": 7200,
+  "id": 1007311,
+  "name": "Durban",
+  "cod": 200
+}
