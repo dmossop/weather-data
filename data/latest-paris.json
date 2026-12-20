@@ -5,41 +5,38 @@
   },
   "weather": [
     {
-      "id": 500,
-      "main": "Rain",
-      "description": "light rain",
-      "icon": "10d"
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 10.89,
-    "feels_like": 10.38,
-    "temp_min": 10.21,
-    "temp_max": 11.43,
-    "pressure": 987,
-    "humidity": 90,
-    "sea_level": 987,
-    "grnd_level": 979
+    "temp": 8.41,
+    "feels_like": 5.35,
+    "temp_min": 7.81,
+    "temp_max": 9.1,
+    "pressure": 990,
+    "humidity": 93,
+    "sea_level": 990,
+    "grnd_level": 982
   },
   "visibility": 10000,
   "wind": {
-    "speed": 6.69,
-    "deg": 220
-  },
-  "rain": {
-    "1h": 0.41
+    "speed": 5.66,
+    "deg": 190
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1797674153,
+  "dt": 1797760562,
   "sys": {
     "type": 2,
     "id": 2012208,
     "country": "FR",
-    "sunrise": 1797666008,
-    "sunset": 1797695705
+    "sunrise": 1797752444,
+    "sunset": 1797782128
   },
   "timezone": 3600,
   "id": 2988507,

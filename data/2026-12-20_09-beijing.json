@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 116.3972,
+    "lat": 39.9075
+  },
+  "weather": [
+    {
+      "id": 803,
+      "main": "Clouds",
+      "description": "broken clouds",
+      "icon": "04n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": -0.06,
+    "feels_like": -0.06,
+    "temp_min": -0.06,
+    "temp_max": -0.06,
+    "pressure": 1031,
+    "humidity": 67,
+    "sea_level": 1031,
+    "grnd_level": 1026
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 0.25,
+    "deg": 261,
+    "gust": 0
+  },
+  "clouds": {
+    "all": 52
+  },
+  "dt": 1797760751,
+  "sys": {
+    "type": 1,
+    "id": 9609,
+    "country": "CN",
+    "sunrise": 1797723101,
+    "sunset": 1797756709
+  },
+  "timezone": 28800,
+  "id": 1816670,
+  "name": "Beijing",
+  "cod": 200
+}
