@@ -5,39 +5,39 @@
   },
   "weather": [
     {
-      "id": 800,
-      "main": "Clear",
-      "description": "clear sky",
-      "icon": "01n"
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": -3.06,
-    "feels_like": -3.06,
-    "temp_min": -3.06,
-    "temp_max": -3.06,
-    "pressure": 1027,
-    "humidity": 73,
-    "sea_level": 1027,
-    "grnd_level": 1022
+    "temp": -4.06,
+    "feels_like": -4.06,
+    "temp_min": -4.06,
+    "temp_max": -4.06,
+    "pressure": 1026,
+    "humidity": 75,
+    "sea_level": 1026,
+    "grnd_level": 1021
   },
   "visibility": 10000,
   "wind": {
-    "speed": 0.78,
-    "deg": 337,
-    "gust": 1.55
+    "speed": 0.59,
+    "deg": 247,
+    "gust": 0.22
   },
   "clouds": {
-    "all": 3
+    "all": 93
   },
-  "dt": 1797853036,
+  "dt": 1797938010,
   "sys": {
     "type": 1,
     "id": 9609,
     "country": "CN",
-    "sunrise": 1797809533,
-    "sunset": 1797843135
+    "sunrise": 1797895963,
+    "sunset": 1797929562
   },
   "timezone": 28800,
   "id": 1816670,
