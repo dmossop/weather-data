@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 26.214,
+    "lat": -29.1211
+  },
+  "weather": [
+    {
+      "id": 801,
+      "main": "Clouds",
+      "description": "few clouds",
+      "icon": "02d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 32.76,
+    "feels_like": 30.64,
+    "temp_min": 32.76,
+    "temp_max": 32.76,
+    "pressure": 1008,
+    "humidity": 19,
+    "sea_level": 1008,
+    "grnd_level": 864
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 8.81,
+    "deg": 248,
+    "gust": 10.7
+  },
+  "clouds": {
+    "all": 24
+  },
+  "dt": 1798024688,
+  "sys": {
+    "type": 5,
+    "id": 50014701,
+    "country": "ZA",
+    "sunrise": 1797995632,
+    "sunset": 1798046053
+  },
+  "timezone": 7200,
+  "id": 1018725,
+  "name": "Bloemfontein",
+  "cod": 200
+}

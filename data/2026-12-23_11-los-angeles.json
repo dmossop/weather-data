@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": -118.2437,
+    "lat": 34.0522
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 7.95,
+    "feels_like": 6.75,
+    "temp_min": 6.54,
+    "temp_max": 9.44,
+    "pressure": 1022,
+    "humidity": 43,
+    "sea_level": 1022,
+    "grnd_level": 1006
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 2.06,
+    "deg": 10
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1798024641,
+  "sys": {
+    "type": 2,
+    "id": 2007097,
+    "country": "US",
+    "sunrise": 1798037738,
+    "sunset": 1798073310
+  },
+  "timezone": -28800,
+  "id": 5368361,
+  "name": "Los Angeles",
+  "cod": 200
+}
