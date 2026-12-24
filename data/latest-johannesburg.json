@@ -5,39 +5,39 @@
   },
   "weather": [
     {
-      "id": 800,
-      "main": "Clear",
-      "description": "clear sky",
-      "icon": "01d"
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 32.27,
-    "feels_like": 34.62,
-    "temp_min": 30.97,
-    "temp_max": 33.26,
-    "pressure": 1007,
-    "humidity": 49,
-    "sea_level": 1007,
+    "temp": 13.88,
+    "feels_like": 13.36,
+    "temp_min": 13.19,
+    "temp_max": 14.48,
+    "pressure": 1020,
+    "humidity": 78,
+    "sea_level": 1020,
     "grnd_level": 831
   },
   "visibility": 10000,
   "wind": {
-    "speed": 1.34,
-    "deg": 107,
-    "gust": 6.71
+    "speed": 0.45,
+    "deg": 89,
+    "gust": 1.79
   },
   "clouds": {
-    "all": 1
+    "all": 100
   },
-  "dt": 1798024471,
+  "dt": 1798111036,
   "sys": {
     "type": 2,
     "id": 2005686,
     "country": "ZA",
-    "sunrise": 1797995599,
-    "sunset": 1798045207
+    "sunrise": 1798082030,
+    "sunset": 1798131634
   },
   "timezone": 7200,
   "id": 993800,

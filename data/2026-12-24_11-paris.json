@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": 2.3488,
+    "lat": 48.8534
+  },
+  "weather": [
+    {
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 8.27,
+    "feels_like": 4.99,
+    "temp_min": 7.46,
+    "temp_max": 10.43,
+    "pressure": 1029,
+    "humidity": 89,
+    "sea_level": 1029,
+    "grnd_level": 1020
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 6.17,
+    "deg": 230
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1798111036,
+  "sys": {
+    "type": 2,
+    "id": 2012208,
+    "country": "FR",
+    "sunrise": 1798098156,
+    "sunset": 1798127846
+  },
+  "timezone": 3600,
+  "id": 2988507,
+  "name": "Paris",
+  "cod": 200
+}
