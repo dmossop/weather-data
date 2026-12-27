@@ -5,39 +5,39 @@
   },
   "weather": [
     {
-      "id": 802,
+      "id": 804,
       "main": "Clouds",
-      "description": "scattered clouds",
-      "icon": "03d"
+      "description": "overcast clouds",
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 6.96,
-    "feels_like": 6.96,
-    "temp_min": 6.85,
-    "temp_max": 9.09,
-    "pressure": 1032,
-    "humidity": 87,
-    "sea_level": 1032,
-    "grnd_level": 1016
+    "temp": 6.18,
+    "feels_like": 6.18,
+    "temp_min": 5.99,
+    "temp_max": 6.43,
+    "pressure": 1017,
+    "humidity": 94,
+    "sea_level": 1017,
+    "grnd_level": 1001
   },
-  "visibility": 10000,
+  "visibility": 4328,
   "wind": {
-    "speed": 0.95,
-    "deg": 231,
-    "gust": 3.6
+    "speed": 0.78,
+    "deg": 307,
+    "gust": 3.1
   },
   "clouds": {
-    "all": 29
+    "all": 100
   },
-  "dt": 1798282198,
+  "dt": 1798369025,
   "sys": {
-    "type": 2,
-    "id": 2113175,
+    "type": 5,
+    "id": 50001217,
     "country": "IT",
-    "sunrise": 1798268526,
-    "sunset": 1798299906
+    "sunrise": 1798354943,
+    "sunset": 1798386347
   },
   "timezone": 3600,
   "id": 3173435,
