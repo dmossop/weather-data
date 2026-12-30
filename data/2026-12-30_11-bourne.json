@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": -0.3833,
+    "lat": 52.7667
+  },
+  "weather": [
+    {
+      "id": 802,
+      "main": "Clouds",
+      "description": "scattered clouds",
+      "icon": "03d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 8.14,
+    "feels_like": 4.49,
+    "temp_min": 6.05,
+    "temp_max": 8.41,
+    "pressure": 999,
+    "humidity": 78,
+    "sea_level": 999,
+    "grnd_level": 991
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 7.2,
+    "deg": 220
+  },
+  "clouds": {
+    "all": 40
+  },
+  "dt": 1798630861,
+  "sys": {
+    "type": 1,
+    "id": 1511,
+    "country": "GB",
+    "sunrise": 1798618427,
+    "sunset": 1798646030
+  },
+  "timezone": 0,
+  "id": 2655099,
+  "name": "Bourne",
+  "cod": 200
+}

@@ -1,0 +1,49 @@
+{
+  "coord": {
+    "lon": -2.5967,
+    "lat": 51.4552
+  },
+  "weather": [
+    {
+      "id": 521,
+      "main": "Rain",
+      "description": "shower rain",
+      "icon": "09d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 7.52,
+    "feels_like": 3.69,
+    "temp_min": 6.99,
+    "temp_max": 8.44,
+    "pressure": 1002,
+    "humidity": 89,
+    "sea_level": 1002,
+    "grnd_level": 996
+  },
+  "visibility": 7000,
+  "wind": {
+    "speed": 7.2,
+    "deg": 260,
+    "gust": 12.35
+  },
+  "rain": {
+    "1h": 0.3
+  },
+  "clouds": {
+    "all": 75
+  },
+  "dt": 1798630603,
+  "sys": {
+    "type": 2,
+    "id": 2001409,
+    "country": "GB",
+    "sunrise": 1798618551,
+    "sunset": 1798646969
+  },
+  "timezone": 0,
+  "id": 2654675,
+  "name": "Bristol",
+  "cod": 200
+}

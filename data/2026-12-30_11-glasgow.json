@@ -1,0 +1,49 @@
+{
+  "coord": {
+    "lon": -4.2576,
+    "lat": 55.8652
+  },
+  "weather": [
+    {
+      "id": 501,
+      "main": "Rain",
+      "description": "moderate rain",
+      "icon": "10d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 5.06,
+    "feels_like": -0.54,
+    "temp_min": 4.37,
+    "temp_max": 5.57,
+    "pressure": 990,
+    "humidity": 83,
+    "sea_level": 990,
+    "grnd_level": 979
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 10.8,
+    "deg": 220,
+    "gust": 15.95
+  },
+  "rain": {
+    "1h": 3.16
+  },
+  "clouds": {
+    "all": 75
+  },
+  "dt": 1798630359,
+  "sys": {
+    "type": 1,
+    "id": 1441,
+    "country": "GB",
+    "sunrise": 1798620464,
+    "sunset": 1798645853
+  },
+  "timezone": 0,
+  "id": 2648579,
+  "name": "Glasgow",
+  "cod": 200
+}
